@@ -1,0 +1,27 @@
+.socialmedia{
+    width:300px;
+    border:1px solid rgb(156, 156, 156);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+}
+.image{
+    width:100px;
+    height:100px;
+}
+h1{
+    margin:0px;
+}
+.details{
+    padding:15px;
+}
+.btn{
+    background-color: black;
+    color: white;
+    padding:8px 20-px;
+    border-radius:5px;
+    border:none;
+}
+p{
+    text-align:justify;
+}
